@@ -1,0 +1,15 @@
+{
+  "original": {
+    "level3": "69228550ebca590ce2f204f052473f228c6c666185e119d8a9bd58f0317f27ee",
+    "sharedassets3.assets": "19a20a3b827db93e501265ef1572fe063bdef71450c2683d5b4706b9368373f8"
+  },
+  "installed": {
+    "level3": "df84d7316cf5a34a46456f2cc93262fa99eaaa5d89fa5863bf90672810ddb604",
+    "sharedassets3.assets": "0325439111d9efe58c8fe209d977c0b0c606aae9ca59abac48acdbb4583ee00b",
+    "Managed/AkazureHair.dll": "6bd3e97cb7646ceffc42f3bfe50b6da9ecdff33a3c74f3bb420d098dca302fcb"
+  },
+  "rig_offset": 3084,
+  "rig_size": 5772,
+  "rig_hash": "09a140224bc0f392edf4b53ee92a7751577f0879b96cc8cd6bc9c8d043283986",
+  "probe_hash": "af5d2412918fb83c8f0575e6a182a3e7ac8c269a2527e64e044489d6eac3656b"
+}
