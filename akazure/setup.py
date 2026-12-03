@@ -1,4 +1,4 @@
-"""Build Akazure's model locally, stage the complete update, then install it."""
+"""Apply the integrated character patch to the supported Steam build."""
 import argparse
 import hashlib
 import json
@@ -83,7 +83,7 @@ def commit(game, changes, temp):
             replace(old, dst)
         raise
 
-def run(game, pmx, uninstall):
+def run(game, uninstall):
     manifest = game.parents[2] / "appmanifest_3548580.acf"
     current = manifest.is_file() and re.search(r'"buildid"\s+"26941692"', manifest.read_text(encoding="utf-8-sig"))
     if not uninstall and not current:
@@ -130,15 +130,7 @@ def run(game, pmx, uninstall):
                 (store / "original" / key).unlink(missing_ok=True)
             print("已卸载。若 Steam 已更新，请在 Steam 中验证游戏文件完整性。")
             return
-        if not pmx or not pmx.is_file():
-            raise ValueError("请选择从 Akazure 原帖下载并解压的 PMX 文件。")
-        files = read(HERE / "inputs.json")
-        models = {f.name: f for f in pmx.parent.rglob("*.png")}
-        for name, digest in files.items():
-            path = pmx if name.endswith(".pmx") else models.get(name)
-            if path is None or sha(path) != digest:
-                raise ValueError("模型版本或贴图与定版不符：" + name)
-        (tmp / "game").mkdir()
+        payload = HERE.parent / "integrated"
         for name, digest in VERSION["original"].items():
             src = game / name
             if sha(src) != digest:
@@ -147,20 +139,14 @@ def run(game, pmx, uninstall):
                 src = store / "original" / name
             if sha(src) != digest:
                 raise ValueError("缺少此 Build 的原版资源。请先在 Steam 验证文件完整性：" + name)
-            shutil.copyfile(src, tmp / "game" / name)
-        subprocess.run([sys.executable, str(HERE / "build.py"), str(tmp), str(pmx)], check=True)
-        rig = (tmp / "rig.bin").read_bytes()
-        if hashlib.sha256(rig).hexdigest() != VERSION["rig_hash"]:
-            raise ValueError("发骨生成校验失败")
-        dll = bytearray((HERE / "AkazureHair.template").read_bytes())
-        i = VERSION["rig_offset"]
-        dll[i:i+len(rig)] = rig
-        (tmp / "Managed").mkdir()
-        (tmp / "Managed/AkazureHair.dll").write_bytes(dll)
+            target = tmp / name
+            subprocess.run([str(payload / "hpatchz.exe"), str(src),
+                            str(payload / "patches" / (name + ".hdiff")), str(target)], check=True)
+            changes[name] = target
+        changes["Managed/AkazureHair.dll"] = payload / "AkazureHair.dll"
         for name, digest in VERSION["installed"].items():
-            if sha(tmp / name) != digest:
-                raise ValueError("定版文件校验失败：" + name)
-            changes[name] = tmp / name
+            if sha(changes[name]) != digest:
+                raise ValueError("整合包文件校验失败：" + name)
         if sha(HERE / "WhaleFingerProbe.dll") != VERSION["probe_hash"]:
             raise ValueError("基础组件校验失败")
         changes["Managed/WhaleFingerProbe.dll"] = HERE / "WhaleFingerProbe.dll"
@@ -186,11 +172,10 @@ def run(game, pmx, uninstall):
         write(tmp / "state.json", state)
         changes[".whale-v1.2/state.json"] = tmp / "state.json"
         commit(game, changes, tmp)
-        print("蓝色大肥鱼 v1.2 安装完成。")
+        print("蓝色大肥鱼 v1.2.1 安装完成。")
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("game", type=Path)
-    ap.add_argument("--pmx", type=Path)
     ap.add_argument("--uninstall", action="store_true")
     args = ap.parse_args()
-    run(args.game.resolve(), args.pmx.resolve() if args.pmx else None, args.uninstall)
+    run(args.game.resolve(), args.uninstall)

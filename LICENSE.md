@@ -2,13 +2,13 @@
 
 ## v1.2 使用的模型与转换工具
 
-Akazure／银月风尘制作的大肥鱼 PMX 及其贴图由玩家从作者原帖下载，适用作者的模型使用约定。角色形象设计来自 ZipZipPipe。作者原帖：https://www.bilibili.com/video/BV1CX1VzVEMh/ 。下文 v1.1 模型的 CC 许可只适用于上一代模型。
+v1.2.1 的角色补丁整合了 Akazure／银月风尘模型及贴图的游戏适配数据。模型与贴图遵循作者使用约定：请勿商用、制作付费内容或制作含色情、血腥、暴力等破坏角色形象的内容；作者允许修改、完善模型。角色形象设计来自 ZipZipPipe。作者原帖：https://www.bilibili.com/video/BV1CX1VzVEMh/ 。下文 v1.1 模型的 CC 许可只适用于上一代模型。
 
 独立 PMX 读取器位于 akazure/mmd_tools，来自 MMD Tools 4.5.14，版权所有 MMD Tools authors，按 GPL-3.0-or-later 提供；完整许可随源文件提供。Python、NumPy、SciPy、Pillow、UnityPy 及 uv 使用各自的上游许可。
 
 ## 项目代码与 v1.1 模型许可
 
-本仓库的源码（`src/`、`installer/`）以及 Release 中的 MOD 内容（模型补丁、MOD 程序）以
+本仓库的源码（`src/`、`installer/`）以及自制 MOD 程序和 v1.1 的模型补丁以
 **知识共享 署名—非商业性使用—相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）** 发布：
 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
 
@@ -34,3 +34,5 @@ v1.1 模型改编自 DeepSeek 角色 Blender 模型：3D 模型作者 B 站 UP �
 《Chill with You : Lo-Fi Story》© Nestopi。游戏本身、台词文本及其翻译的权利归原权利人所有。
 本 MOD 为玩家自制，与 Nestopi 无关，不包含任何游戏文件，需要正版游戏。
 
+
+整合包随附的 CPython 3.12.10 Windows x64 嵌入式运行环境由 Python Software Foundation 提供，许可证位于 runtime/LICENSE.txt。
