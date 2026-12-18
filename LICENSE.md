@@ -1,8 +1,14 @@
 # 许可
 
-## v1.2 和 v1.3 使用的模型与转换工具
+## 模型与配音署名
 
-v1.2.1 和 v1.3 的角色补丁整合了 Akazure／银月风尘模型及贴图的游戏适配数据。模型与贴图遵循作者使用约定：请勿商用、制作付费内容或制作含色情、血腥、暴力等破坏角色形象的内容；作者允许修改、完善模型。角色形象设计来自 ZipZipPipe。作者原帖：https://www.bilibili.com/video/BV1CX1VzVEMh/ 。下文 v1.1 模型的 CC 许可只适用于上一代模型。
+- **3D 模型制作** `@Akazure` · **策划 / 委托** `@银月风尘` · **形象设计** `@ZipZipPipe`。见 [B 站模型原视频 BV1CX1VzVEMh](https://www.bilibili.com/video/BV1CX1VzVEMh/)。请遵循原作者的非商用等使用约定。
+- **声音模型（yu1 音色）** `@铭言Sir`。见 [B 站声音模型原视频 BV1Q4kpz3Eh3](https://www.bilibili.com/video/BV1Q4kpz3Eh3/)。声音模型采用 [CC BY-NC-SA 4.0（署名、非商业性使用、相同方式共享）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。
+- **合成工具** [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS)。完整版包含使用 yu1 音色合成并调校的中文台词，不包含模型权重、参考录音或合成工具。
+
+## v1.2 和 v1.3 角色模型与转换工具
+
+本 MOD 对原模型和贴图进行了游戏适配，包括骨骼、动作和服饰调整。模型与贴图遵循作者使用约定：请勿商用、制作付费内容或制作含色情、血腥、暴力等破坏角色形象的内容；作者允许修改、完善模型。角色形象设计来自 ZipZipPipe。作者原帖：https://www.bilibili.com/video/BV1CX1VzVEMh/ 。下文 v1.1 模型的 CC 许可只适用于上一代模型。
 
 独立 PMX 读取器位于 akazure/mmd_tools，来自 MMD Tools 4.5.14，版权所有 MMD Tools authors，按 GPL-3.0-or-later 提供；完整许可随源文件提供。Python、NumPy、SciPy、Pillow、UnityPy 及 uv 使用各自的上游许可。
 
@@ -17,10 +23,6 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
 - 相同方式共享：改编后的作品须以相同许可发布。
 
 v1.1 模型改编自 DeepSeek 角色 Blender 模型：3D 模型作者 B 站 UP 主 @大鹅追鸭（GitHub xxxxxxur，https://github.com/xxxxxxur/deepseek-blender-model ，CC BY-NC-SA 4.0）；角色形象作者 B 站 @ZipZipPipe。
-
-## v1.3 中文配音
-
-本版使用 [@铭言sir](https://space.bilibili.com/386992101) 发布的 yu1 大肥鱼音色资源（MYSIR_DFY_YU1 中的 GPT-SoVITS-5 版本），通过 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) 生成并处理中文台词。感谢音色资源作者和原声创作者。请保留署名，仅限非商业使用。完整版仅含生成后的台词音频，不含模型权重、参考录音或合成工具。
 
 ## 第三方内容
 

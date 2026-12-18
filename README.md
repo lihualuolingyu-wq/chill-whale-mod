@@ -31,9 +31,13 @@
 - 288 个发骨驱动刘海、侧发、后发和呆毛。两侧鬓发连续弯曲，后发会随着动作倾斜、滞后和回摆。部分姿势下发丝可能轻微接触肩部或椅背。
 - 完整版包含 1759 条中文配音，涵盖本体和扩展内容，部分语气声和旧版未配音台词保留原声。仅模型包保留电脑上已有的语音设置和文件。
 
-## 作者与使用
+## 模型与配音署名
 
-本 MOD 免费，仅限非商业使用，需要正版游戏。模型由 Akazure／银月风尘制作，角色形象参考 ZipZipPipe 的设计。请遵守作者的使用约定：禁止商用或制作付费内容，请勿制作含色情、血腥、暴力等破坏角色形象的内容。[模型发布视频](https://www.bilibili.com/video/BV1CX1VzVEMh/) · [Akazure 主页](https://space.bilibili.com/1736815)
+- **3D 模型制作** `@Akazure` · **策划 / 委托** `@银月风尘` · **形象设计** `@ZipZipPipe`。见 [B 站模型原视频 BV1CX1VzVEMh](https://www.bilibili.com/video/BV1CX1VzVEMh/)。请遵循原作者的非商用等使用约定。
+- **声音模型（yu1 音色）** `@铭言Sir`。见 [B 站声音模型原视频 BV1Q4kpz3Eh3](https://www.bilibili.com/video/BV1Q4kpz3Eh3/)。声音模型采用 [CC BY-NC-SA 4.0（署名、非商业性使用、相同方式共享）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。
+- **合成工具** [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS)。完整版包含使用 yu1 音色合成并调校的中文台词，不包含模型权重、参考录音或合成工具。
+
+本 MOD 免费，仅限非商业使用，需要正版游戏。禁止商用或制作付费内容，请勿制作含色情、血腥、暴力等破坏角色形象的内容。
 
 本项目使用 MMD Tools 读取 PMX。声库、语音合成工具、游戏及第三方程序的署名和许可见 [许可说明](LICENSE.md)。游戏由 Nestopi 开发，本项目为玩家制作。上一代模型的署名与发布说明见 [v1.1 说明](docs/v1.1.md)。
 
