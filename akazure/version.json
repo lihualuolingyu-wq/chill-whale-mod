@@ -1,15 +1,15 @@
 {
   "original": {
-    "level3": "69228550ebca590ce2f204f052473f228c6c666185e119d8a9bd58f0317f27ee",
-    "sharedassets3.assets": "19a20a3b827db93e501265ef1572fe063bdef71450c2683d5b4706b9368373f8"
+    "level3": "65f3284d1e6d5ba006ed0197d55d15b2c92ab5c3dfc82c3b3ebce50b6769296b",
+    "sharedassets3.assets": "691bfff61cfacb5884f6a6ff2512a9668b36c98114de763df382dabd8a586de5"
   },
   "installed": {
-    "level3": "df84d7316cf5a34a46456f2cc93262fa99eaaa5d89fa5863bf90672810ddb604",
-    "sharedassets3.assets": "0325439111d9efe58c8fe209d977c0b0c606aae9ca59abac48acdbb4583ee00b",
-    "Managed/AkazureHair.dll": "6bd3e97cb7646ceffc42f3bfe50b6da9ecdff33a3c74f3bb420d098dca302fcb"
+    "level3": "2e586887fb04fff9f4f2196532c84caa3db9b325066e6bfad966a4e495635f73",
+    "sharedassets3.assets": "8a91ada6b757a99b3be1d881e5096e568f5e2fce3e2de365345df868da0461b2",
+    "Managed/AkazureHair.dll": "4731a98c6a70b6f8415941fb0cfb576c0583870f7f0ebf673979b2f07a12f482"
   },
-  "rig_offset": 3084,
+  "rig_offset": 12312,
   "rig_size": 5772,
   "rig_hash": "09a140224bc0f392edf4b53ee92a7751577f0879b96cc8cd6bc9c8d043283986",
-  "probe_hash": "af5d2412918fb83c8f0575e6a182a3e7ac8c269a2527e64e044489d6eac3656b"
+  "probe_hash": "3c19259d8fea4302b81e15028ee8c6bee9ecc96fdce84dcd6b4940428453376e"
 }

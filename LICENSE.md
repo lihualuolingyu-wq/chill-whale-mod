@@ -1,8 +1,8 @@
 # 许可
 
-## v1.2 使用的模型与转换工具
+## v1.2 和 v1.3 使用的模型与转换工具
 
-v1.2.1 的角色补丁整合了 Akazure／银月风尘模型及贴图的游戏适配数据。模型与贴图遵循作者使用约定：请勿商用、制作付费内容或制作含色情、血腥、暴力等破坏角色形象的内容；作者允许修改、完善模型。角色形象设计来自 ZipZipPipe。作者原帖：https://www.bilibili.com/video/BV1CX1VzVEMh/ 。下文 v1.1 模型的 CC 许可只适用于上一代模型。
+v1.2.1 和 v1.3 的角色补丁整合了 Akazure／银月风尘模型及贴图的游戏适配数据。模型与贴图遵循作者使用约定：请勿商用、制作付费内容或制作含色情、血腥、暴力等破坏角色形象的内容；作者允许修改、完善模型。角色形象设计来自 ZipZipPipe。作者原帖：https://www.bilibili.com/video/BV1CX1VzVEMh/ 。下文 v1.1 模型的 CC 许可只适用于上一代模型。
 
 独立 PMX 读取器位于 akazure/mmd_tools，来自 MMD Tools 4.5.14，版权所有 MMD Tools authors，按 GPL-3.0-or-later 提供；完整许可随源文件提供。Python、NumPy、SciPy、Pillow、UnityPy 及 uv 使用各自的上游许可。
 
@@ -18,7 +18,13 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
 
 v1.1 模型改编自 DeepSeek 角色 Blender 模型：3D 模型作者 B 站 UP 主 @大鹅追鸭（GitHub xxxxxxur，https://github.com/xxxxxxur/deepseek-blender-model ，CC BY-NC-SA 4.0）；角色形象作者 B 站 @ZipZipPipe。
 
+## v1.3 中文配音
+
+本版使用 [@铭言sir](https://space.bilibili.com/386992101) 发布的 yu1 大肥鱼音色资源（MYSIR_DFY_YU1 中的 GPT-SoVITS-5 版本），通过 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) 生成并处理中文台词。感谢音色资源作者和原声创作者。请保留署名，仅限非商业使用。完整版仅含生成后的台词音频，不含模型权重、参考录音或合成工具。
+
 ## 第三方内容
+
+下表中 RVC、IndexTTS 及其合成组件为历史版本的配音记录。
 
 | 内容 | 来源 | 许可 / 条款 |
 |------|------|-------------|
@@ -27,7 +33,7 @@ v1.1 模型改编自 DeepSeek 角色 Blender 模型：3D 模型作者 B 站 UP �
 | 合成用到的组件 | Amphion MaskGCT 语义编码器 / facebook w2v-bert-2.0 / CAMPPlus / NVIDIA BigVGAN | CC BY-NC 4.0 / MIT / Apache-2.0 / MIT |
 | 补丁工具 `hpatchz.exe` | HDiffPatch（housisong） | MIT，全文附在 `LICENSES/` |
 
-中文配音是使用 IndexTTS 生成的衍生内容，对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不承担任何责任。
+旧版中文配音是使用 IndexTTS 生成的衍生内容，对原模型所作的任何改动与原模型原始权利人无关，原始权利人对该衍生品不承担任何责任。
 
 ## 游戏
 

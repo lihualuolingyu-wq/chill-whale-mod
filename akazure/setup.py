@@ -85,13 +85,15 @@ def commit(game, changes, temp):
 
 def run(game, uninstall):
     manifest = game.parents[2] / "appmanifest_3548580.acf"
-    current = manifest.is_file() and re.search(r'"buildid"\s+"26941692"', manifest.read_text(encoding="utf-8-sig"))
+    current = manifest.is_file() and re.search(r'"buildid"\s+"27492737"', manifest.read_text(encoding="utf-8-sig"))
     if not uninstall and not current:
-        raise ValueError("仅适用于 Steam Build 26941692。请检查所选的游戏目录。")
-    store = game / ".whale-v1.2"
+        raise ValueError("仅适用于 Steam Build 27492737。请检查所选的游戏目录。")
+    if not uninstall and (game / ".whale-v1.2/state.json").exists():
+        raise ValueError("请先用旧版 v1.2.1 的卸载器清理安装记录，验证 Steam 游戏文件后再安装。")
+    store = game / ".whale-v1.3"
     store.mkdir(exist_ok=True)
     # Windows releases this lock even if the installer terminates unexpectedly.
-    with (store / "lock").open("a+b") as lock, tempfile.TemporaryDirectory(prefix="whale-v12-") as scratch:
+    with (store / "lock").open("a+b") as lock, tempfile.TemporaryDirectory(prefix="whale-v13-") as scratch:
         msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
         tmp = Path(scratch)
         statefile = store / "state.json"
@@ -105,7 +107,7 @@ def run(game, uninstall):
             raise ValueError("本机备份记录包含未知文件")
         if uninstall:
             if not state:
-                print("此目录没有 v1.2 安装记录。")
+                print("此目录没有 v1.3 安装记录。")
                 return
             for key, entry in state.items():
                 dst = game / key
@@ -124,7 +126,7 @@ def run(game, uninstall):
                     changes[key] = orig if entry["before"] else None
                 else:
                     print("保留已改变的文件：" + key)
-            changes[".whale-v1.2/state.json"] = None
+            changes[".whale-v1.3/state.json"] = None
             commit(game, changes, tmp)
             for key in state:
                 (store / "original" / key).unlink(missing_ok=True)
@@ -134,7 +136,7 @@ def run(game, uninstall):
         for name, digest in VERSION["original"].items():
             src = game / name
             if sha(src) != digest:
-                if sha(src) != VERSION["installed"][name]:
+                if sha(src) != VERSION["installed"][name] and not (name in state and state[name]["before"] == digest and sha(src) == state[name]["after"]):
                     raise ValueError("游戏资源版本不符，请先在 Steam 验证文件完整性：" + name)
                 src = store / "original" / name
             if sha(src) != digest:
@@ -170,12 +172,15 @@ def run(game, uninstall):
             if before == after:
                 del changes[key]
         write(tmp / "state.json", state)
-        changes[".whale-v1.2/state.json"] = tmp / "state.json"
+        changes[".whale-v1.3/state.json"] = tmp / "state.json"
         commit(game, changes, tmp)
-        print("蓝色大肥鱼 v1.2.1 安装完成。")
+        print("蓝色大肥鱼 v1.3.0-rc8 安装完成。")
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("game", type=Path)
     ap.add_argument("--uninstall", action="store_true")
     args = ap.parse_args()
     run(args.game.resolve(), args.uninstall)
+
+
+

@@ -1,22 +1,35 @@
 # 蓝色大肥鱼 MOD · Chill with You : Lo-Fi Story
 
-**v1.2.1 整合版**支持 Windows x64 上的 Steam Build **26941692**。本版采用 Akazure／银月风尘的大肥鱼模型，沿用玩家实机确认的第十一版动作和头发效果。角色形象设计来自 ZipZipPipe。
+**[v1.3.0-rc8 预发布版](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/tag/v1.3.0-rc8)** · Windows x64 · Steam Build **27492737**
 
-## 下载与安装
+本版适配游戏本体和 DLC 的全身动作。进入扩展场景需要拥有并安装对应 DLC。安装包不含游戏原始文件、DLC 或语音模型权重。
 
-1. 在 [v1.2.1 下载页](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/tag/v1.2.1) 选一个安装包。想听中文配音选 **full**；想保留游戏原声选 **model-only**。两者的模型和头发效果相同。
-2. 退出游戏，解压整个 ZIP，双击 **install.cmd**。模型、贴图、头发组件和离线安装工具都已包含，安装器会自动查找 Steam 游戏目录。
-3. 看到安装完成后启动游戏。低头看书、伸展和转身时最容易看到后发的滞后与回摆。配音版请打开游戏的语音音量。
+| 下载 | 内容 |
+| --- | --- |
+| [完整版 full](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc8/WhaleMOD-v1.3.0-rc8-full.zip) | 模型、动作适配和 1,759 条中文配音 |
+| [模型版 model-only](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc8/WhaleMOD-v1.3.0-rc8-model-only.zip) | 仅更新模型与动作，保留现有配音 |
 
-卸载时退出游戏，运行同一安装包中的 **uninstall.cmd**。备份在游戏数据目录的 `.whale-v1.2` 文件夹。若 Steam 已更新，卸载器会跳过旧版本的大型资源，请在 Steam 中验证游戏文件完整性。
+请下载其中一个 ZIP。GitHub 自动生成的 Source code 缺少安装运行环境。
 
-从 **v1.1** 升级前，请让 Steam 更新到指定 Build 并验证游戏文件完整性，再运行新安装器。如果已经更新游戏，请直接使用 Steam 验证，避免运行 v1.1 的旧卸载器恢复旧版资源。旧游戏 Build 26586283 的用户可取用 [v1.1 发行页](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/tag/v1.1)。
+## 更新内容
+
+- 修复低头时的头颈断开，恢复手指骨骼比例，调整白色领饰与颈部的贴合。
+- 书桌前的裙摆随坐高和侧倾调整，减少桌沿闪烁。楼梯坐姿、迈步、擦拭和离座动作分别适配。
+- 床边使用笔记本和放回电脑时调整裙面。收腿、听音乐、玩玩具和起身时，围裙与蓝裙随膝盖和手掌位置调整。
+- 完整版采用 GPT-SoVITS-5 与 yu1 大肥鱼音色（B3 方案）重新制作中文配音。与 v1.2.1 相比新增 474 个语音文件名，移除 13 个旧文件名，净增 461 条。
+
+## 安装与还原
+
+1. 退出游戏。使用 v1.3.0-rc1 至 rc7 的玩家可以直接升级。若以前使用 v1.2 或 v1.2.1 安装器，请先用配套卸载器清理安装记录，随后在 Steam 验证游戏文件。在旧版 v1.1 已经被游戏更新覆盖时，不要用 v1.1 的卸载器恢复旧资源。
+2. 完整解压一个压缩包。full 包含中文配音，model-only 不包含语音，也不会清除已有的配音。双击 install.cmd，看到安装完成后再启动游戏。请不要混合解压两个版本。
+3. 卸载时退出游戏，运行同一包中的 uninstall.cmd。保留游戏目录下的 .whale-v1.3 备份目录。游戏再次更新后卸载器会跳过已换版的大型资源，必要时请使用 Steam 验证游戏文件。
+4. 已用独立 Unity 副本和 Blender 检查 204 段动作的 2,812 个采样姿势。床边仍有 3 个过渡姿势出现围裙与蓝裙局部重叠。动态头发、手部与道具、家具遮挡仍可能在个别镜头发生穿插。
 
 ## 本版效果
 
 - 眼睛、眨眼、口型、肩部和手指均按新模型适配，隐藏了原角色的眼镜和耳机。
 - 288 个发骨驱动刘海、侧发、后发和呆毛。两侧鬓发连续弯曲，后发会随着动作倾斜、滞后和回摆。部分姿势下发丝可能轻微接触肩部或椅背。
-- 完整版包含 1298 条中文配音，与 v1.1 使用同一套配音。部分语气声保留游戏原声。仅模型包保留电脑上已有的语音设置和文件。
+- 完整版包含 1759 条中文配音，涵盖本体和扩展内容，部分语气声和旧版未配音台词保留原声。仅模型包保留电脑上已有的语音设置和文件。
 
 ## 作者与使用
 
@@ -26,8 +39,4 @@
 
 ## 构建与校验
 
-`akazure/build.py` 将本地 PMX 适配到指定 Build；`akazure/version.json` 记录定版哈希。`src/AkazureHair.cs` 是头发动态源码。安装器使用 HDiffPatch 将整合补丁应用到玩家自己的游戏文件，并校验角色、场景和头发组件与第十一版定版完全一致。已正常安装 v1.2 的玩家可以继续使用。支持指定目录，例如在 PowerShell 中运行：
-
-```powershell
-.\installer\setup.ps1 -GameData "D:\SteamLibrary\steamapps\common\Chill with You Lo-Fi Story\Chill With You_Data"
-```
+安装器使用 HDiffPatch 对本机原版文件应用补丁，并检查资源和组件的 SHA-256。版本记录在 akazure/version.json，语音清单在 akazure/voice-hashes.json。

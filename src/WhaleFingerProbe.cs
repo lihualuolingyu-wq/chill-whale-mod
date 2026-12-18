@@ -110,12 +110,7 @@ public static class WhaleFingerProbe {
    if(hsType==null){hsType=Type.GetType("Bulbul.HeroineService, Assembly-CSharp");if(hsType==null){stepFailed=true;return;}hsAnim=hsType.GetField("_animator",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Public);}
    if(hs==null&&Time.unscaledTime>=hsNext){hsNext=Time.unscaledTime+1f;hs=UnityEngine.Object.FindObjectOfType(hsType) as Behaviour;}
    if(hs==null||!hs.isActiveAndEnabled||hsAnim==null)return;var a=hsAnim.GetValue(hs) as Animator;if(a!=null&&a.isHuman)Apply(a);}catch(Exception){stepFailed=true;}}
- static void ApplyCore(Animator a){if(!camHooked){camHooked=true;try{Camera.onPreCull+=OnCam;UnityEngine.Rendering.RenderPipelineManager.beginCameraRendering+=OnRP;}catch(Exception){}}if(lpFailed)return;try{if(a!=lpActor||Time.unscaledTime>=nextScan){lpActor=a;nextScan=Time.unscaledTime+2f;Scan(a);}
-  for(int i=0;i<targets.Count;i++){var tr=targets[i].Key;Vector3 o;if(tr!=null&&origLP.TryGetValue(tr,out o))tr.localPosition=o;}
-  bool ik=true;for(int k=0;k<6;k++){armT[k]=a.GetBoneTransform(ARM[k]);if(armT[k]==null)ik=false;}
-  if(ik)for(int s=0;s<2;s++){tgtH[s]=armT[s*3+2].position;tgtE[s]=armT[s*3+1].position;tgtR[s]=armT[s*3+2].rotation;}
-  for(int i=0;i<targets.Count;i++){var tr=targets[i].Key;if(tr!=null)tr.localPosition=targets[i].Value;}
-  if(ik&&!noIK)for(int s=0;s<2;s++)SolveArm(armT[s*3],armT[s*3+1],armT[s*3+2],tgtH[s],tgtE[s],tgtR[s]);}catch(Exception){lpFailed=true;}}
+ static void ApplyCore(Animator a){if(!camHooked){camHooked=true;try{Camera.onPreCull+=OnCam;UnityEngine.Rendering.RenderPipelineManager.beginCameraRendering+=OnRP;}catch(Exception){}}lpActor=a;}
  public static bool noIK;
  // HAIR: the mesh has extra bone slots 56.. (one per hair chain bone of the source rig) that the scene binds to the Head. Here each gets its own transform under the Head,
  // driven by a small verlet chain: follows the head with lag, hangs toward gravity, sways a little, limited to a cone around the rigid pose.
@@ -155,3 +150,4 @@ public static class WhaleFingerProbe {
   while(vOrder.Count>40){var o=vOrder[0];vOrder.RemoveAt(0);AudioClip oc;if(vCache.TryGetValue(o,out oc)){vCache.Remove(o);if(oc!=null)UnityEngine.Object.Destroy(oc);}}return w;}
  public static void Tick(Animator a){if(a==null||!a.isHuman)return;Apply(a);}
 }
+
