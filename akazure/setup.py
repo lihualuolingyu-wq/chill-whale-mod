@@ -174,7 +174,7 @@ def run(game, uninstall):
         write(tmp / "state.json", state)
         changes[".whale-v1.3/state.json"] = tmp / "state.json"
         commit(game, changes, tmp)
-        print("蓝色大肥鱼 v1.3.0-rc14 安装完成。")
+        print("蓝色大肥鱼 v1.3.0 安装完成。")
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("game", type=Path)

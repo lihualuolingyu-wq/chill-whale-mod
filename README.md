@@ -1,21 +1,22 @@
 # 蓝色大肥鱼 MOD · Chill with You : Lo-Fi Story
 
-**[v1.3.0-rc14 预发布版](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/tag/v1.3.0-rc14)** · Windows x64 · Steam Build **27492737**
+**[v1.3.0 正式版](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/tag/v1.3.0)** · Windows x64 · Steam Build **27492737**
 
 本版适配游戏本体和 DLC 的全身动作。进入扩展场景需要拥有并安装对应 DLC。安装包不含游戏原始文件、DLC 或语音模型权重。
 
 | 下载 | 内容 |
 | --- | --- |
-| [完整版 full](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc14/WhaleMOD-v1.3.0-rc14-full.zip) | 模型、动作适配和 1,759 条中文配音 |
-| [模型版 model-only](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc14/WhaleMOD-v1.3.0-rc14-model-only.zip) | 仅更新模型与动作，保留现有配音 |
+| [完整版 full](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0/WhaleMOD-v1.3.0-full.zip) | 模型、动作适配和 1,759 条中文配音 |
+| [模型版 model-only](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0/WhaleMOD-v1.3.0-model-only.zip) | 仅更新模型与动作，保留现有配音 |
 
-请下载其中一个 ZIP。GitHub 自动生成的 Source code 缺少安装运行环境。
+**已安装 RC14 的玩家无需重装。** 正式版沿用 RC14 的模型、动作和配音。
 
-## RC14 沙发收腿坐姿修正
+首次安装请下载其中一个 ZIP。GitHub 自动生成的 Source code 缺少安装运行环境。
+
+## 沙发收腿坐姿修正
 
 - 双脚收上坐垫时，侧裙沿着坐垫垂下，遮住原来大腿侧面的大开口。膝头的围裙弧度也更圆滑。
 - 这项调整适用于静坐、听音乐和玩玩具。裙形随双膝和双脚的位置逐渐变化。
-- **已安装 RC13 的玩家推荐下载 model-only**，可以保留当前配音。完整版沿用 1,759 条中文配音。
 
 ## v1.3 系列更新
 
@@ -26,7 +27,7 @@
 
 ## 安装与还原
 
-1. 退出游戏。使用 v1.3.0-rc1 至 rc13 的玩家可以直接升级。若以前使用 v1.2 或 v1.2.1 安装器，请先用配套卸载器清理安装记录，随后在 Steam 验证游戏文件。在旧版 v1.1 已经被游戏更新覆盖时，不要用 v1.1 的卸载器恢复旧资源。
+1. 退出游戏。使用 v1.3.0-rc1 至 rc14 的玩家可以直接升级。若以前使用 v1.2 或 v1.2.1 安装器，请先用配套卸载器清理安装记录，随后在 Steam 验证游戏文件。在旧版 v1.1 已经被游戏更新覆盖时，不要用 v1.1 的卸载器恢复旧资源。
 2. 完整解压一个压缩包。full 包含中文配音，model-only 不包含语音，也不会清除已有的配音。双击 install.cmd，看到安装完成后再启动游戏。请不要混合解压两个版本。
 3. 卸载时退出游戏，运行同一包中的 uninstall.cmd。保留游戏目录下的 .whale-v1.3 备份目录。游戏再次更新后卸载器会跳过已换版的大型资源，必要时请使用 Steam 验证游戏文件。
 
