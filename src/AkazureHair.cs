@@ -93,6 +93,15 @@ public sealed class AkazureHair : MonoBehaviour {
         target.SetBlendShapeWeight(drape+4,100f*(1-desk-step)*values.x*Ease((.19f-heel)/.115f));
         values=Vector4.Lerp(values,new Vector4(1,0,0,0),desk+step);
         for(int i=0;i<4;i++)target.SetBlendShapeWeight(drape+i,100f*values[i]);
+        // Fold the side panel onto the cushion only while both feet are tucked up.
+        float tuckDistance=Vector3.Distance(pos,new Vector3(2.308813f,.730601f,-1.635883f));
+        if(tuckDistance<.27f){
+            tuckDistance=Mathf.Max(tuckDistance,Vector3.Distance(leftKnee.position,new Vector3(2.581581f,.962058f,-1.599024f)));
+            tuckDistance=Mathf.Max(tuckDistance,Vector3.Distance(rightKnee.position,new Vector3(2.707624f,.814077f,-1.763750f)));
+            tuckDistance=Mathf.Max(tuckDistance,Vector3.Distance(leftFoot.position,new Vector3(2.917370f,.720325f,-1.706562f)));
+            tuckDistance=Mathf.Max(tuckDistance,Vector3.Distance(rightFoot.position,new Vector3(2.923260f,.715193f,-2.119385f)));
+        }
+        target.SetBlendShapeWeight(drape+144,100f*Ease((.27f-tuckDistance)/.21f));
     }
 
 
