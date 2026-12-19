@@ -1,21 +1,22 @@
 # 蓝色大肥鱼 MOD · Chill with You : Lo-Fi Story
 
-**[v1.3.0-rc9 预发布版](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/tag/v1.3.0-rc9)** · Windows x64 · Steam Build **27492737**
+**[v1.3.0-rc13 预发布版](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/tag/v1.3.0-rc13)** · Windows x64 · Steam Build **27492737**
 
 本版适配游戏本体和 DLC 的全身动作。进入扩展场景需要拥有并安装对应 DLC。安装包不含游戏原始文件、DLC 或语音模型权重。
 
 | 下载 | 内容 |
 | --- | --- |
-| [完整版 full](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc9/WhaleMOD-v1.3.0-rc9-full.zip) | 模型、动作适配和 1,759 条中文配音 |
-| [模型版 model-only](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc9/WhaleMOD-v1.3.0-rc9-model-only.zip) | 仅更新模型与动作，保留现有配音 |
+| [完整版 full](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc13/WhaleMOD-v1.3.0-rc13-full.zip) | 模型、动作适配和 1,759 条中文配音 |
+| [模型版 model-only](https://github.com/lihualuolingyu-wq/chill-whale-mod/releases/download/v1.3.0-rc13/WhaleMOD-v1.3.0-rc13-model-only.zip) | 仅更新模型与动作，保留现有配音 |
 
 请下载其中一个 ZIP。GitHub 自动生成的 Source code 缺少安装运行环境。
 
-## RC9 沙发场景修复
+## RC13 沙发坐姿与裙摆调整
 
-- 在书架旁的沙发上拿起或放下笔记本电脑时，手臂移动不再误触发收腿动作的裙形修正，减少整条裙摆突然弹起的情况。
-- 调整白围裙与蓝色长裙之间的间距，让裙面在电脑下方保持分层。裙面单独平滑，保留原有腿部和鞋子的位置。
-- **已经安装 RC8 的玩家推荐下载 model-only**。本次没有更换中文配音，完整版沿用 RC8 的 1,759 条配音。
+- 使用笔记本电脑时，白围裙从腰前顺着大腿铺开，蓝裙在膝头向下垂落，保留下摆花边。拿放电脑时，裙面随手部位置逐渐调整。
+- 拉开白围裙正反面的间距，减少打字和操作触控板时出现的深色细条与闪烁。
+- 调整看书、玩掌机时的裙面弧度和动作衔接，减少裙摆挡住手和道具的情况。
+- **已安装 RC9 且希望保留配音的玩家，推荐下载 model-only**。完整版沿用 1,759 条中文配音。
 
 ## v1.3 系列更新
 
@@ -26,10 +27,15 @@
 
 ## 安装与还原
 
-1. 退出游戏。使用 v1.3.0-rc1 至 rc8 的玩家可以直接升级。若以前使用 v1.2 或 v1.2.1 安装器，请先用配套卸载器清理安装记录，随后在 Steam 验证游戏文件。在旧版 v1.1 已经被游戏更新覆盖时，不要用 v1.1 的卸载器恢复旧资源。
+1. 退出游戏。使用 v1.3.0-rc1 至 rc12 的玩家可以直接升级。若以前使用 v1.2 或 v1.2.1 安装器，请先用配套卸载器清理安装记录，随后在 Steam 验证游戏文件。在旧版 v1.1 已经被游戏更新覆盖时，不要用 v1.1 的卸载器恢复旧资源。
 2. 完整解压一个压缩包。full 包含中文配音，model-only 不包含语音，也不会清除已有的配音。双击 install.cmd，看到安装完成后再启动游戏。请不要混合解压两个版本。
 3. 卸载时退出游戏，运行同一包中的 uninstall.cmd。保留游戏目录下的 .whale-v1.3 备份目录。游戏再次更新后卸载器会跳过已换版的大型资源，必要时请使用 Steam 验证游戏文件。
-4. 已用独立 Unity 副本和 Blender 检查 204 段动作的 2,812 个采样姿势。床边仍有 3 个过渡姿势出现围裙与蓝裙局部重叠。动态头发、手部与道具、家具遮挡仍可能在个别镜头发生穿插。
+
+## 验证范围与已知问题
+
+使用 Blender 检查了 1,612 帧笔记本电脑相关动作，未检出围裙与蓝裙互穿，也未检出裙面与电脑、腿或鞋相交。独立 Unity 副本另复测了 1,877 个样本，包含 12 组动作衔接。两个安装包均通过安装和卸载测试。
+
+拿放电脑时仍有 80 帧出现围裙正反面局部相交，实际画面可能仍有细条或闪烁。床边其他动作还有 3 个样本出现围裙与蓝裙局部重叠。
 
 ## 本版效果
 
